@@ -66,7 +66,13 @@ The static website is built using Jekyll, a Ruby Gem.
   $ bundle install
   ```
 
-* Run locally:
+* Run locally via the Ruby `serve` script:
+
+  ```{bash}
+  $ ruby serve.rb
+  ```
+
+  Or via the default Jekyll `serve` command:
 
   ```{bash}
   $ bundle exec jekyll serve
