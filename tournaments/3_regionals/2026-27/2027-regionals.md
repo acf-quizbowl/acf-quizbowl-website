@@ -58,7 +58,7 @@ If you have any questions about hosting ACF Regionals or the host bid process, p
 ## Registration
 
 > [!IMPORTANT]
-> To register a team for ACF Regionals, please fill out the central [registration form]() once available. If possible, teams should register for the site that is geographically closest to them and/or is in the region where they would normally play. Registration will close on a date TBA at 11:59 PM Pacific Time.
+> To register a team for ACF Regionals, please fill out the central [registration form](https://docs.google.com/forms/d/e/1FAIpQLSdXPR7WyE3fEjAy0f4ZWyMrj6ezh_M9aT6frNYNtnBoaQtWVQ/). If possible, teams should register for the site that is geographically closest to them and/or is in the region where they would normally play. Registration will close on a date TBA at 11:59 PM Pacific Time.
 
 ## Distribution
 
@@ -131,25 +131,25 @@ In general, teams whose players are all attending the same college/university an
 
 Mirrors will by default be regional. ACF reserves the right to move teams and staffers between sites.
 
-| Region              | Site |
-| ------------------- | ---- |
-| Northeast           | TBA  |
-| Upstate NY          | TBA  |
-| Upper Mid-Atlantic  | TBA  |
-| Lower Mid-Atlantic  | TBA  |
-| Southeast           | TBA  |
-| Florida             | TBA  |
-| Great Lakes         | TBA  |
-| Midwest             | TBA  |
-| North               | TBA  |
-| South Central       | TBA  |
-| Northwest           | TBA  |
-| Mountain West       | TBA  |
-| Northern California | TBA  |
-| Southern California | TBA  |
-| Eastern Canada      | TBA  |
-| United Kingdom      | TBA  |
-| Overflow            | TBA  |
+| Region              | Site                  |
+| ------------------- | --------------------- |
+| Northeast           | TBA                   |
+| Upstate NY          | N/A                   |
+| Upper Mid-Atlantic  | Rutgers               |
+| Lower Mid-Atlantic  | Virginia Tech         |
+| Southeast           | Vanderbilt            |
+| Florida             | University of Florida |
+| Great Lakes         | Case Western          |
+| Midwest             | TBA                   |
+| North               | Minnesota             |
+| South Central       | UT Dallas             |
+| Northwest           | Washington (online)   |
+| Mountain West       | N/A                   |
+| Northern California | Stanford              |
+| Southern California | UC San Diego          |
+| Eastern Canada      | Ottawa                |
+| United Kingdom      | Imperial              |
+| Overflow            | Washington (online)   |
 
 ## Past Tournaments
 
